@@ -654,7 +654,7 @@ class CardJitsuWaterLogic(IWaddle):
         await self.send_zm(
             "gw",
             winner.seat_id,
-            1,
+            0,
             amulet.serialize(),
             "false",
         )
